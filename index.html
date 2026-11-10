@@ -189,6 +189,15 @@
       border-radius: 10px;
       box-shadow: 0 2px 10px rgba(0,0,0,0.25);
     }
+    .tre-pulsanti {
+      display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 12px auto;
+    }
+    .tre-pulsanti a.pulsante-top {
+      display: inline-block; padding: 10px 22px; border-radius: 8px; font-weight: bold;
+      text-decoration: none; color: #fff; background: linear-gradient(90deg, #8B00FF, #FF1493);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3); letter-spacing: 1px;
+    }
+    .tre-pulsanti a.pulsante-top:hover { filter: brightness(1.15); }
   </style>
 </head>
 <body>
@@ -201,7 +210,13 @@
 
 <header>
  <img src="logo.png" alt="logo" width="155" height="155" />  <p><i> <span class="gradient-benvenuti" data-tr="benvenuti">Benvenuti</span>
-  </i></p><p data-tr="header-desc">Un semplicissimo <a target="_blank" href="https://tunnel.libars.it/">strumento</a> di scambio tra persone,<br>pensato per rafforzare le comunità locali e l'economia del territorio.</p>
+  </i></p>
+  <div class="tre-pulsanti">
+    <a class="pulsante-top" target="_blank" rel="noopener" href="https://tunnel.libars.it/">STRUMENTO</a>
+    <a class="pulsante-top" target="_blank" rel="noopener" href="https://amiis.byethost18.com/b2b/italia.php">B2B</a>
+    <a class="pulsante-top" target="_blank" rel="noopener" href="https://www.unoravaleunora.it/">SOSTIENI</a>
+  </div>
+  <p data-tr="header-desc">Un semplicissimo <a target="_blank" href="https://tunnel.libars.it/">strumento</a> di scambio tra persone,<br>pensato per rafforzare le comunità locali e l'economia del territorio.</p>
   <a target="_blank" href="video-bdt.mp4"><img src="ora-friulcoin.png" alt="1 ora = 1 Friulcoin" class="img-200" width="200" height="200" loading="lazy" /><br>VIDEO PRESENTAZIONE</a><br>
   <br><i><font color="#FFFF00">
   <span data-tr="header-motto">I teritoris a restin vîfs dome se lis personis a àn i struments par restâ e cence struments concrez, ancje lis miors peraulis a restin vuêdis.<br>
